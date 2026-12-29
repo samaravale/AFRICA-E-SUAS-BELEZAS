@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destino — África e suas Belezas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/destino.css">
+</head>
+<body class="destination-page">
+  <header class="site-header destination-header">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span><span>África e suas <strong>Belezas</strong></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav"><a href="../index.html#categorias">Experiências</a><a href="../index.html#destinos">Destinos</a><a href="../index.html#curiosidades">Curiosidades</a><a href="../index.html#galeria">Galeria</a></nav>
+  </header>
+
+  <main>
+    <section class="destination-hero">
+      <img id="destination-image" src="" alt="">
+      <div class="destination-hero-overlay"></div>
+      <div class="destination-hero-content">
+        <p class="eyebrow" id="destination-region"></p>
+        <h1 id="destination-name"></h1>
+        <p id="destination-lead"></p>
+      </div>
+    </section>
+
+    <section class="destination-intro">
+      <div class="intro-title"><p class="eyebrow dark">Conheça o destino</p><h2 id="intro-title"></h2></div>
+      <div class="intro-text"><p id="destination-description"></p><div class="quick-facts" id="quick-facts"></div></div>
+    </section>
+
+    <section class="attractions-section">
+      <div class="section-heading"><p class="eyebrow dark">Imperdível</p><h2>Principais atrações</h2></div>
+      <div class="attractions-grid" id="attractions"></div>
+    </section>
+
+    <section class="culture-section">
+      <div class="culture-copy">
+        <p class="eyebrow">Cultura & gastronomia</p>
+        <h2 id="culture-title"></h2>
+        <p id="culture-description"></p>
+        <div class="taste-card"><span>Sabores para provar</span><h3 id="food-name"></h3><p id="food-description"></p></div>
+      </div>
+      <div class="culture-image"><img id="culture-image" src="" alt=""></div>
+    </section>
+
+    <section class="curiosity-section">
+      <p class="eyebrow dark">Curiosidade</p>
+      <blockquote id="destination-curiosity"></blockquote>
+    </section>
+
+    <section class="destination-gallery section">
+      <div class="section-heading"><p class="eyebrow dark">Olhares sobre</p><h2 id="gallery-title"></h2></div>
+      <div class="destination-gallery-grid" id="destination-gallery"></div>
+    </section>
+
+    <nav class="destination-navigation" aria-label="Navegação entre destinos">
+      <a id="previous-destination" href="#"><span>Anterior</span><strong></strong></a>
+      <a class="all-destinations" href="../index.html#destinos">Todos os destinos</a>
+      <a id="next-destination" href="#"><span>Próximo</span><strong></strong></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer"><div class="footer-brand"><span class="brand-mark">A</span><h2>África e suas Belezas</h2><p>Descubra um continente inteiro em cada jornada.</p></div><div class="footer-links"><h3>Explorar</h3><a href="../index.html#categorias">Experiências</a><a href="../index.html#destinos">Destinos</a></div><div class="footer-links"><h3>Continente</h3><a href="../index.html#curiosidades">Curiosidades</a><a href="../index.html#galeria">Galeria</a></div><a class="back-top" href="#" aria-label="Voltar ao topo">↑</a></footer>
+
+  <dialog class="lightbox" id="lightbox"><button type="button" aria-label="Fechar imagem">×</button><img src="" alt="Imagem ampliada"></dialog>
+  <script src="../js/main.js"></script>
+  <script src="../js/destinos.js"></script>
+</body>
+</html>
