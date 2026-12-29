@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra as belezas naturais, culturais e históricas da África.">
+  <title>África e suas Belezas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <a class="brand" href="index.html" aria-label="Página inicial">
+      <span class="brand-mark">A</span>
+      <span>África e suas <strong>Belezas</strong></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <a href="#categorias">Experiências</a>
+      <a href="#destinos">Destinos</a>
+      <a href="#curiosidades">Curiosidades</a>
+      <a href="#galeria">Galeria</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img src="imagens/hero.jpg" alt="Paisagem africana ao pôr do sol" class="hero-image">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Um continente sem limites</p>
+        <h1 id="hero-title">África: um continente, infinitas belezas para descobrir</h1>
+        <p>Das savanas infinitas às cidades milenares, explore paisagens, povos e histórias que transformam cada viagem em uma descoberta.</p>
+        <a class="button button-gold" href="#destinos">Explorar destinos <span aria-hidden="true">→</span></a>
+      </div>
+      <a class="hero-scroll" href="#categorias" aria-label="Ir para experiências">Descer <span>↓</span></a>
+    </section>
+
+    <section class="section categories" id="categorias">
+      <div class="section-heading reveal">
+        <p class="eyebrow dark">Escolha sua aventura</p>
+        <h2>O continente em sete mundos</h2>
+      </div>
+      <div class="category-grid">
+        <a class="category-card tall reveal" href="#galeria" data-category="natureza">
+          <img src="imagens/natureza.jpg" alt="Paisagem natural na África">
+          <div class="category-label"><span>01</span><h3>Natureza & paisagens</h3></div>
+        </a>
+        <a class="category-card reveal" href="#galeria" data-category="praias">
+          <img src="imagens/praia.jpg" alt="Praia tropical africana">
+          <div class="category-label"><span>02</span><h3>Praias & ilhas</h3></div>
+        </a>
+        <a class="category-card reveal" href="#galeria" data-category="desertos">
+          <img src="imagens/deserto.jpg" alt="Dunas no deserto africano">
+          <div class="category-label"><span>03</span><h3>Desertos</h3></div>
+        </a>
+        <a class="category-card reveal" href="#galeria" data-category="vida-selvagem">
+          <img src="imagens/vida-selvagem.jpg" alt="Vida selvagem africana">
+          <div class="category-label"><span>04</span><h3>Animais & vida selvagem</h3></div>
+        </a>
+        <a class="category-card reveal" href="#galeria" data-category="historia">
+          <img src="imagens/historia.jpg" alt="Monumento histórico africano">
+          <div class="category-label"><span>05</span><h3>História & monumentos</h3></div>
+        </a>
+        <a class="category-card reveal" href="#galeria" data-category="cultura">
+          <img src="imagens/cultura.jpg" alt="Expressão cultural africana">
+          <div class="category-label"><span>06</span><h3>Cultura & tradições</h3></div>
+        </a>
+        <a class="category-card reveal" href="#galeria" data-category="gastronomia">
+          <img src="imagens/gastronomia.jpg" alt="Culinária africana">
+          <div class="category-label"><span>07</span><h3>Gastronomia</h3></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section destinations" id="destinos">
+      <div class="section-heading reveal">
+        <p class="eyebrow dark">Roteiros extraordinários</p>
+        <h2>Destinos para guardar na memória</h2>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=marrocos"><img src="imagens/marrocos.jpg" alt="Marrocos"><span>África do Norte</span></a>
+          <div class="destination-info"><h3>Marrocos</h3><p>Cores, kasbahs e o silêncio hipnótico do Saara.</p><a href="destinos/destino.html?pais=marrocos">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=egito"><img src="imagens/egito.jpg" alt="Egito"><span>Vale do Nilo</span></a>
+          <div class="destination-info"><h3>Egito</h3><p>Templos e pirâmides que atravessaram milênios.</p><a href="destinos/destino.html?pais=egito">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=africa-do-sul"><img src="imagens/africa-do-sul.jpg" alt="África do Sul"><span>Do oceano à savana</span></a>
+          <div class="destination-info"><h3>África do Sul</h3><p>Vinhedos, montanhas, cidades vibrantes e safaris.</p><a href="destinos/destino.html?pais=africa-do-sul">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=tanzania"><img src="imagens/tanzania.jpg" alt="Tanzânia"><span>Grandes migrações</span></a>
+          <div class="destination-info"><h3>Tanzânia</h3><p>Serengeti, Ngorongoro e Zanzibar em um só país.</p><a href="destinos/destino.html?pais=tanzania">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=quenia"><img src="imagens/quenia.jpg" alt="Quênia"><span>Coragem selvagem</span></a>
+          <div class="destination-info"><h3>Quênia</h3><p>Massai Mara, o Índico e paisagens cinematográficas.</p><a href="destinos/destino.html?pais=quenia">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=namibia"><img src="imagens/namibia.jpg" alt="Namíbia"><span>Horizontes infinitos</span></a>
+          <div class="destination-info"><h3>Namíbia</h3><p>Dunas vermelhas, coastlines e cielos límpidos.</p><a href="destinos/destino.html?pais=namibia">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=seychelles"><img src="imagens/seychelles.jpg" alt="Seychelles"><span>Ilhas de sonho</span></a>
+          <div class="destination-info"><h3>Seychelles</h3><p>Granito antigo, águas cristalinas e florestas únicas.</p><a href="destinos/destino.html?pais=seychelles">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=mauricio"><img src="imagens/mauricio.jpg" alt="Maurício"><span>Oceano Índico</span></a>
+          <div class="destination-info"><h3>Maurício</h3><p>Recifes, lagoas, cascatas e sabor criolo.</p><a href="destinos/destino.html?pais=mauricio">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=etiopia"><img src="imagens/etiopia.jpg" alt="Etiópia"><span>Berço de culturas</span></a>
+          <div class="destination-info"><h3>Etiópia</h3><p>Igrejas esculpidas, altas terras e café ancestral.</p><a href="destinos/destino.html?pais=etiopia">Conhecer <span>→</span></a></div>
+        </article>
+        <article class="destination-card reveal">
+          <a class="destination-image" href="destinos/destino.html?pais=zimbabue"><img src="imagens/zimbabue.jpg" alt="Zimbábue"><span>Pedras & queda-d’água</span></a>
+          <div class="destination-info"><h3>Zimbábue</h3><p>Ruínas antigas e as majestosas Cataratas Vitória.</p><a href="destinos/destino.html?pais=zimbabue">Conhecer <span>→</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section" id="curiosidades">
+      <div class="quote-image reveal"><img src="imagens/vida-selvagem.jpg" alt="Elefante africano"></div>
+      <div class="quote-content reveal">
+        <p class="eyebrow">Sabia que</p>
+        <blockquote>“A África abriga a maior diversidade linguística do mundo, com mais de 2.000 idiomas falados.”</blockquote>
+        <div class="fact-grid">
+          <div><strong>54</strong><span>países</span></div>
+          <div><strong>2.000+</strong><span>línguas</span></div>
+          <div><strong>8.000</strong><span>km de costa</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="galeria">
+      <div class="section-heading reveal">
+        <p class="eyebrow dark">Momentos do continente</p>
+        <h2>Uma galeria para sonhar</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item wide" data-full="imagens/natureza.jpg" aria-label="Ampliar paisagem natural"><img src="imagens/natureza.jpg" alt="Paisagem natural da África"></button>
+        <button class="gallery-item" data-full="imagens/marrocos.jpg" aria-label="Ampliar Marrocos"><img src="imagens/marrocos.jpg" alt="Arquitetura marroquina"></button>
+        <button class="gallery-item" data-full="imagens/egito.jpg" aria-label="Ampliar Egito"><img src="imagens/egito.jpg" alt="Paisagem do Egito"></button>
+        <button class="gallery-item" data-full="imagens/praia.jpg" aria-label="Ampliar praia"><img src="imagens/praia.jpg" alt="Praia de águas claras"></button>
+        <button class="gallery-item wide" data-full="imagens/vida-selvagem.jpg" aria-label="Ampliar vida selvagem"><img src="imagens/vida-selvagem.jpg" alt="Vida selvagem africana"></button>
+        <button class="gallery-item" data-full="imagens/cultura.jpg" aria-label="Ampliar cultura"><img src="imagens/cultura.jpg" alt="Cultura africana"></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-mark">A</span><h2>África e suas Belezas</h2><p>Descubra um continente inteiro em cada jornada.</p></div>
+    <div class="footer-links"><h3>Explorar</h3><a href="#categorias">Experiências</a><a href="#destinos">Destinos</a><a href="#curiosidades">Curiosidades</a></div>
+    <div class="footer-links"><h3>Países</h3><a href="destinos/destino.html?pais=marrocos">Marrocos</a><a href="destinos/destino.html?pais=egito">Egito</a><a href="destinos/destino.html?pais=tanzania">Tanzânia</a></div>
+    <a class="back-top" href="#topo" aria-label="Voltar ao topo">↑</a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox"><button type="button" aria-label="Fechar imagem">×</button><img src="" alt="Imagem ampliada da galeria"></dialog>
+  <script src="js/main.js"></script>
+</body>
+</html>
